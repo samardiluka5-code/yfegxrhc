@@ -1,0 +1,8 @@
+{
+  "name": "CineBoard AI",
+  "description": "A professional AI-powered storyboard generator that transforms scripts into cinematic visuals and provides a creative assistant chatbot.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
