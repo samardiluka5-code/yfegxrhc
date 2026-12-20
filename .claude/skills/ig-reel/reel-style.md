@@ -15,16 +15,22 @@ Rules for every future reel:
 10. Caption: concrete facts + source, one CTA, search terms, 3 hashtags; run caption.py + detect.py.
 
 ## Visual style for text (reference added by user 2026-12-20: refs/text-style-ref.png)
-Reference: a dark "psychology explainer" reel (black scene, white text). Copy the LOOK, never the video.
+User clarification: ONLY the text gets a black background. The scene itself stays as before
+(bright, colourful 3D like the approved reels). Do NOT make the whole screen dark.
 
-- **Background and scene:** near-black to dark grey (#0b0b0d to #1a1a1d), monochrome. Objects are drawn as white or light-grey glowing line art (wireframes, outlines) with soft bloom. The only colour is ONE accent (Steppable orange #f26b1d) used for the main character or the key object. No sky blue, no colourful backgrounds.
-- **Headline (top):** big, bold, UPPERCASE, white, 1-2 lines, centred, inside the safe zone (y > 230 px on 1080x1920). Soft white glow. It states the idea of the current part ("SAME PSYCHOLOGY AS CASINOS"). A thin white line under it works as a progress bar for the section. The headline stays up for the whole section, not for one word.
-- **Karaoke captions (lower third, above y = 1440):** 1-3 words at a time, bold, lowercase allowed. The word being spoken sits in a WHITE rounded box with BLACK text. The others are white text on a dark translucent rounded box, and the next word is greyed out. Synced word by word to the voice.
-- **Object tags:** small white-outline pills with white UPPERCASE text on black ("PSYCHOLOGY", "CASINO") pinned to objects in the scene. They name what you are looking at.
-- **Numbered steps:** white circles with a black number (1, 2, 3, 4) placed in the scene when the voice says "step 1, step 2..."; the active one glows.
-- **Chapter bar (bottom, above the caption zone):** a thin progress line plus a small label on the left ("PROOF") and the chapter name on the right ("THE DOPAMINE LOOP"), in small white caps.
+- **Text boxes:** all on-screen text is WHITE letters on a BLACK box (#000 to #111, rounded corners, little padding). This applies to:
+  - titles/captions,
+  - the headline,
+  - scene tags,
+  - in-scene labels and counters.
+  No coloured text boxes for the main text.
+- **Headline (top):** big, bold, UPPERCASE, white on black box, 1-2 lines, centred, inside the safe zone (y > 230 px on 1080x1920). It states the idea of the current part and stays up for the whole section.
+- **Karaoke captions (lower third, above y = 1440):** 1-3 words at a time, bold, white on a black rounded box. The word being spoken can be inverted (white box with black text) to show where the voice is. Synced word by word.
+- **Object tags:** small black pills with a thin white outline and white UPPERCASE text, pinned to the object they name.
+- **Numbered steps:** black circles with white numbers (1, 2, 3); the active one is highlighted.
+- **Accent:** Steppable orange (#f26b1d) only for a thin outline/underline or the highlighted word, never as the text background for normal text.
 - **Rules:**
-  - White text on black: always high contrast, never colour on colour.
-  - At most one headline, one caption line and 1-2 tags on screen at a time.
-  - Everything the voice names is labelled on screen.
-  - Keep everything inside the safe zone. The right 230 px stay clear (action rail).
+  - Always maximum contrast: white on black.
+  - Everything the voice names is labelled.
+  - At most one headline, one caption line and 1-2 tags on screen at once.
+  - Keep everything inside the safe zone, and keep the right 230 px clear.
