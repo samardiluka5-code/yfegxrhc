@@ -40,6 +40,14 @@ python3 beats.py script.txt --target 30     # timed beat sheet before you shoot
    file, and it is the user's own evidence about which formulas are working in
    their niche right now. It beats the defaults in this file.
 
+## House style (read before every reel)
+
+Read `reel-style.md` in this folder (synced to `~/.claude/instagram/reel-style.md`) before
+writing or animating any reel. Its rules override the defaults in this file: one clear linear
+idea, each shot shows exactly what the voice says, and the dark look: white bold UPPERCASE
+headline on black, karaoke captions (the active word in a white box with black text),
+white-outline object tags, and one orange accent. The reference frame is `refs/text-style-ref.png`.
+
 ## The shape
 
 A Reel is decided in the first two seconds and kept by the next five.
