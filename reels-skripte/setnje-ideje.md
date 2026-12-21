@@ -117,3 +117,41 @@ Na kraju svakog reela ide pravi screenshot iz appa.
   - Luka hoda po kuhinji
   - par u trgovačkom centru
   - par po kiši
+
+---
+
+# Još ideja (6–11)
+
+## 6. Samo moji koraci (~20 s), hook 78 STRONG
+> **We walked 6 km together, and only my steps counted.** At the end of the walk, she opened the app and saw 400 steps. So she was sure the app was broken, until she found her phone on the charger at home. Your phone only counts steps when it moves with you, so the whole walk counted for me and not for her. Now she checks her pocket before we even leave the door.
+
+Kadrovi: [park_dan] + [par_hoda_sretni] → [karta_rute] 6 km → [mob_koraci_0]/400 + Ana [ana_cijeli_shock] → [kuhinja_dan], mobitel na punjaču + [reakcija_question] → tekst `No phone = no steps` → Ana na vratima [ana_cijeli_smug] → app_home.
+
+## 7. Ista ruta, različiti koraci (~22 s), hook 46
+> **We walked the exact same 6 km, and she got 1,100 more steps than me.** So she said she won, but I said we walked the same route. Then we figured out why: her legs are shorter, so every step she takes covers less ground. That means she needs more steps for the same distance. So technically she did more work, and she won't let me forget it.
+
+Kadrovi: [park_dan] + [karta_rute] → [luka_vs_ana] (7,900 vs 9,000) → oblačići → Ana i Luka jedno uz drugo, Ana je niža, [tragovi_stopala] gušći → [cilj_dosegnut] iznad Ane → app_home.
+
+Provjera: dužina koraka je otprilike 0,41 × visina. Za 185 cm to je oko 0,76 m, pa je 6 km oko 7.900 koraka. Za 162 cm to je oko 0,67 m, pa je 6 km oko 9.000 koraka. Razlika je oko 1.100.
+
+## 8. Korak broj 10.000 (~24 s), hook 40, ali je najjača emocija
+> **On our anniversary he made me walk 10,000 steps, and I found out why at step 10,000.** He said he wanted to beat his goal, so we walked all over the city. I was tired and complaining by step 8,000. But he kept checking his phone and choosing the route. And exactly at step 10,000, we were standing where we first met, and he got down on one knee.
+
+Kadrovi: [ulica_dan] + [par_hoda_on_umoran] → [riva_dan] + [mob_koraci] 8,000, Ana [ana_cijeli_sad] → Luka [luka_poza_phone] → [riva_zalazak], [mob_koraci] 10,000 → [srca_niz] + [konfete] (treba nova poza: Luka na koljenu) → app_home.
+
+## 9. Šoping i leg day (~20 s), hook 48
+> **Shopping with my girlfriend was 14,000 steps, and my leg day was 3,000.** In the morning I did squats at the gym, but I spent most of it sitting between sets. Then in the afternoon she said "just one store", so I went with her. Six stores and three floors later, my phone said 14,000 steps. So now I count shopping as cardio.
+
+Kadrovi: [torba_teretana] + [mob_koraci] 3,000 → Luka sjedi [luka_poza_sit] → [trgovacki_centar] + oblačić `"Just one store."` → [scena_centar_par] + znak FLOOR 3 → [mob_koraci_6000_cilj] → 14,000 + [cilj_dosegnut] → app_home.
+
+## 10. Poziv s mamom (~20 s), hook 37
+> **My girlfriend paces when she's on the phone, and one call with her mom was 4,000 steps.** It started at the kitchen table, but after one minute she was walking circles around the kitchen. Forty minutes later she was still talking, and still walking. So when she finally hung up, she had done the Halfway Hero task without leaving the apartment. Now I call her mom when she's behind on steps.
+
+Kadrovi: [kuhinja_dan], Ana [ana_poza_phone] → Ana hoda u krug [ana_hod_01–08] → [sat] +40 min, [mob_koraci] 4,000 → [mob_zadatak_gotov] "Halfway Hero" → Luka [luka_cijeli_smug] → app_tasks.
+
+Provjera: 40 minuta × oko 100 koraka u minuti je 4.000. **Moraš potvrditi koliko koraka treba za Halfway Hero.**
+
+## 11. Pas je radio samo na jednom (~20 s), hook 35
+> **We got a dog so we'd walk more, and it only worked on one of us.** Every morning at 6, the dog wakes him up. So he takes it out while I sleep for another hour. After one month he's at 9,000 steps a day, and I'm still at 3,000. Now he's two levels ahead of me, and the dog doesn't even look at me.
+
+Kadrovi: [spavaca_soba] + [pas] + [sat] 6:00 → [luka_hod_sa_psom_01–08] na [ulica_zora] → [spavaca_soba], Ana [ana_glava_sleep] + [reakcija_zzz] → [luka_vs_ana] (9,000 vs 3,000) → [mob_level_up] Luka → [pas] okrenut od Ane → app_home.
