@@ -34,3 +34,9 @@ User clarification: ONLY the text gets a black background. The scene itself stay
   - Everything the voice names is labelled.
   - At most one headline, one caption line and 1-2 tags on screen at once.
   - Keep everything inside the safe zone, and keep the right 230 px clear.
+
+## Hook first, then one connected story (user rule, 2026-12-21)
+- The HOOK is the very first sentence of the voiceover and the first card on screen. No intro, no setup before it.
+- Every next sentence must continue the one before it (so / because / then / but / that is why). If you read the voiceover out loud as one paragraph, it must sound like one story, not a list of separate lines.
+- Test before showing the user: cover the hook and read sentence 2. If it does not obviously follow from the hook, rewrite it.
+- Never jump between topics or scenes without a link word or a clear cause.
