@@ -40,3 +40,8 @@ User clarification: ONLY the text gets a black background. The scene itself stay
 - Every next sentence must continue the one before it (so / because / then / but / that is why). If you read the voiceover out loud as one paragraph, it must sound like one story, not a list of separate lines.
 - Test before showing the user: cover the hook and read sentence 2. If it does not obviously follow from the hook, rewrite it.
 - Never jump between topics or scenes without a link word or a clear cause.
+
+## Hookovi: bez ponavljanja formule
+- NE počinjati svaki reel s "Nobody told you". Svaki reel mora imati drugačiji oblik hooka (izjava, citat, priznanje, pitanje...).
+- Hook score iz alata je samo pomoć, ne cilj. Važnije: je li priča jasna i zanimljiva (tvoj najgledaniji reel imao je score 50.7).
+- Prva 1-2 s: vizualni hook (vizualni-hookovi/V1-V6) + tekst hooka od prvog kadra.
