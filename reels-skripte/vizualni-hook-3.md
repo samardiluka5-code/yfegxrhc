@@ -45,7 +45,7 @@ You want to beat her every week.
 |---|---|---|
 | 0:00 | `HIS EX: +2,000 STEPS A WEEK` | **V1**: mobitel pada i vibrira, banner "M." |
 | 0:04 | `His phone lights up.` | [dnevna_soba_noc_s_kaucem], Ana [ana_cijeli_shock] |
-| 0:06 | `"Who's M?" / "Nobody."` | dva oblačića, Luka [luka_cijeli_sweat] + [reakcija_sweat] |
+| 0:06 | `"Who's M?" / "Nobody."` | dva oblačića, Luka [luka_cijeli_shock] + [reakcija_sweat] |
 | 0:08 | `#1 · HIS EX` | [mob_liga_tjedan], na vrhu "M", **V5** kratko (zum na Anu) |
 | 0:11 | `"She walks a lot."` | Luka [luka_cijeli_sad], Ana [ana_cijeli_angry] + [reakcija_anger] |
 | 0:14 | `"Fine. So do I."` | Ana izlazi, [ulica_zora] + [ana_hod] |
