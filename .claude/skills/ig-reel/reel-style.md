@@ -45,3 +45,10 @@ User clarification: ONLY the text gets a black background. The scene itself stay
 - NE počinjati svaki reel s "Nobody told you". Svaki reel mora imati drugačiji oblik hooka (izjava, citat, priznanje, pitanje...).
 - Hook score iz alata je samo pomoć, ne cilj. Važnije: je li priča jasna i zanimljiva (tvoj najgledaniji reel imao je score 50.7).
 - Prva 1-2 s: vizualni hook (vizualni-hookovi/V1-V6) + tekst hooka od prvog kadra.
+
+## Skripta mora teći kao govor, ne kao robot (VAŽNO)
+- Rečenice NE smiju biti odvojene kratke izjave ("Researchers tested it. Fast means... Slow means...").
+- Svaka rečenica se veže na prethodnu: because, so, and, but, then, when, after that.
+- Hook odmah objašnjava ZAŠTO: "Stop walking at one speed, because scientists in Japan found a better way." a ne "Don't walk at one speed." pa nova odvojena rečenica.
+- Test: pročitaj naglas. Ako zvuči kao popis, a ne kao da prijatelju nešto objašnjavaš, prepiši.
+- Kratke rečenice samo za naglasak (npr. "No workout."), nikad cijela skripta.
