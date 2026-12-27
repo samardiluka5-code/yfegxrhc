@@ -75,13 +75,12 @@ So add one friend to your league tonight, because when your friend runs 1 more k
 | | L5 (3 minute dnevno) | L6 (prijatelji) |
 |---|---|---|
 | Hook score (izmjereno) | 80.8 | 75.1 |
-| Human score (izmjereno) | 87.6 PASS | vidi alat* |
+| Human score (izmjereno) | 87.6 PASS | 79.4 PASS |
 | Pogledano (procjena) | 60–75% | 60–72% |
 | Realni pregledi (procjena) | 1.000–3.000 | 800–2.500 |
 | Dobar scenarij | 4.000–15.000 | 3.000–10.000 |
 | Glavni signal | spremanja | **tagiranje prijatelja** |
 
-\* Kratki naglasci su namjerni zbog ritma govora.
 
 **Preporuka:**
 - **L5 prvi:** univerzalna tema (nema vremena za teretanu) i vrlo jaka brojka.
